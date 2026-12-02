@@ -6,6 +6,10 @@ class Luca < Formula
   license "MIT"
   head "https://github.com/Kyome22/LUCA.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/Kyome22/LUCA/releases/download/3.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a01dd4a5a5f528e2a0a39041e72e0d63340f80d15844f37f07227eca721ef991"
+  end
 
   depends_on xcode: ["26.0", :build]
 

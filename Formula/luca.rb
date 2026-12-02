@@ -1,15 +1,11 @@
 class Luca < Formula
   desc "Command-line tool to construct LUCA for Xcode project"
   homepage "https://github.com/Kyome22/LUCA"
-  url "https://github.com/Kyome22/LUCA/archive/refs/tags/3.2.0.tar.gz"
-  sha256 "689d54eff5094ff232682f3beee984f0f752bcce3302b90a8851756eefe6ef72"
+  url "https://github.com/Kyome22/LUCA/archive/refs/tags/3.3.0.tar.gz"
+  sha256 "5c044a6bcd3aeb17f928d8cfe5a91ad235c35c792fd5edf7bb6d048838d2fa0d"
   license "MIT"
   head "https://github.com/Kyome22/LUCA.git", branch: "main"
 
-  bottle do
-    root_url "https://github.com/Kyome22/LUCA/releases/download/3.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "712d1493ded57c729b8edb4a2aa897a41fc76032923264d0a5f27241c1edbc28"
-  end
 
   depends_on xcode: ["26.0", :build]
 
